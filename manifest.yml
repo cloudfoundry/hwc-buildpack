@@ -2,16 +2,16 @@
 language: hwc
 default_versions:
 - name: hwc
-  version: 142.0.0
+  version: 145.0.0
 dependencies:
 - name: hwc
-  version: 142.0.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/hwc/hwc_142.0.0_windows_x86-64_any-stack_c9e3c248.zip
-  sha256: c9e3c2482024f24c376402a740e0d7427df75012690152085ff9327e3292c3af
+  version: 145.0.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/hwc/hwc_145.0.0_windows_x86-64_any-stack_a720de5b.zip
+  sha256: a720de5b2b616ce8db9a38191194a439fc603037ef88e99f49512332b5762b20
   cf_stacks:
   - windows
-  source: https://github.com/cloudfoundry/hwc/archive/142.0.0.tar.gz
-  source_sha256: 53a3e5d3f6fb08756559609fab513084c31eca83380b64c914f0c1e21f6cbb2a
+  source: https://github.com/cloudfoundry/hwc/archive/145.0.0.tar.gz
+  source_sha256: 9ab261043e3237002a9a4fcd3ef7cabc1865cd0a6cc3a3057207980b2cbf1e91
 include_files:
 - CHANGELOG
 - LICENSE
